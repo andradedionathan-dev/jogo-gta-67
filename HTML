@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Life 2D - Mundo Aberto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Início -->
+    <div id="tela-inicio" class="overlay">
+        <h1>CITY LIFE 2D</h1>
+        <p>Explore a cidade, dirija veículos, trabalhe e compre todas as casas para vencer!</p>
+        <div class="controles-info">
+            <p><strong>W, A, S, D / Setas:</strong> Mover ou Dirigir</p>
+            <p><strong>Tecla E:</strong> Entrar/Sair de veículos, Trabalhar ou Comprar Casas</p>
+        </div>
+        <button id="btn-jogar">INICIAR JOGO</button>
+    </div>
+
+    <!-- HUD (Interface durante o jogo) -->
+    <div id="hud" class="hidden">
+        <div class="status-box">
+            <span>Dinheiro: R$ <strong id="dinheiro">100</strong></span>
+            <span>Casas: <strong id="casas">0</strong> / 3</span>
+            <span>Modo: <strong id="modo">A pé</strong></span>
+        </div>
+        <div id="mensagem-acao"></div>
+    </div>
+
+    <!-- Tela de Vitória -->
+    <div id="tela-vitoria" class="overlay hidden">
+        <h1>PARABÉNS, MAGNATA!</h1>
+        <p>Você comprou todas as propriedades da cidade!</p>
+        <p>Saldo final: R$ <span id="saldo-final">0</span></p>
+        <button onclick="location.reload()">JOGAR NOVAMENTE</button>
+    </div>
+
+    <!-- Área do Jogo -->
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
